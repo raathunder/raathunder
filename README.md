@@ -23,14 +23,13 @@ Development and performance evaluation of an AI chatbot using Large Language Mod
 
 **Technologies:** Python, LLMs, FAISS, Embeddings, RAG
 
-[Project Documentation](YOUR_AI_CHATBOT_REPOSITORY_LINK)
-
+[Project Documentation](https://github.com/raathunder/ai-chatbot-rag)
 ### 🖥️ BizVue – Frontend Application
 Frontend development involving Angular-based web applications, UI components and modern frontend engineering.
 
 **Technologies:** Angular, TypeScript, JavaScript, Sass
 
-[Project Documentation](YOUR_BIZVUE_REPOSITORY_LINK)
+[Project Documentation](https://github.com/raathunder/bizvue)
 
 ### 🛒 E-commerce App using React Redux
 A web-based e-commerce application featuring product listings, product detail pages, state management and REST API integration.
@@ -42,7 +41,7 @@ A web-based e-commerce application featuring product listings, product detail pa
 ### 🎓 School Management System
 An academic project focused on developing a school management application to support educational administration and management functionality.
 
-[Project Documentation](YOUR_SCHOOL_MANAGEMENT_REPOSITORY_LINK)
+[Project Documentation](https://github.com/raathunder/school-management-system))
 
 ### 🔍 Pokedex Application
 A web application demonstrating dynamic data presentation, API integration and frontend application development.
@@ -52,7 +51,7 @@ A web application demonstrating dynamic data presentation, API integration and f
 ### 🛍️ Sulav Shopping / ShareSasar
 Web-based application projects demonstrating practical web development, application functionality and user-focused development.
 
-[Project Documentation](YOUR_SHOPPING_OR_SHARESASAR_REPOSITORY_LINK)
+[Project Documentation](https://github.com/raathunder/sulav-shopping)
 
 ## Education
 
